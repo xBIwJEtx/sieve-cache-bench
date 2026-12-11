@@ -1,0 +1,55 @@
+
+"AMD uProf (Version:6.0.1520.0)"
+PERFORMANCE ANALYSIS REPORT
+
+EXECUTION
+Target Path:,".\sieve.exe"
+Command Line Arguments:,"seg 1000000000 32 1 3 "
+Working Directory:,"C:\Users\USER\Primesieve"
+Environment Variables:
+CPU Details:,"Family(0x19), Model(0x44), Number of Cores(16)"
+Operating System:,"Win1125H2-64"
+Collect Command:,"AMDuProfCLI.exe collect --config tbp -o results\uprof_tbp .\sieve.exe seg 1000000000 32 1 3"
+Report Command:,"AMDuProfCLI.exe report -i results\uprof_tbp"
+
+PROFILE DETAILS
+Profile Session Type:,"Time-based Sampling"
+Profile Scope:,"Single Application"
+CPU Mask:,"0-15"
+CPU Affinity Mask:,"0-15"
+Profile Start Time:,"Sat Dec 12 01:38:20 2026"
+Profile End Time:,"Sat Dec 12 01:38:22 2026"
+Profile Duration:,"1.613 seconds"
+Data Folder:,"C:\Users\USER\Primesieve\results\uprof_tbp"
+Virtual Machine:,"Yes"
+Hypervisor Vendor:,"Microsoft Hyper-V"
+Call Stack Sampling:,"False"
+Selected View:,"Time based hotspots"
+
+MONITORED EVENTS
+TBP Events:,Name,Interval,Description
+,"CPU_TIME","1.000 milliseconds","CPU Time is the time in which the CPU core is executing the code."
+
+
+APPLICATION PERFORMANCE SNAPSHOT
+Thread Count,"2"
+
+
+"10 HOTTEST FUNCTIONS (Sort Event - CPU_TIME)"
+FUNCTION,"CPU_TIME" (seconds),Module
+"sieve_segmented(unsigned __int64,unsigned __int64)",0.4600,"c:\users\USER\primesieve\sieve.exe"
+"memset",0.0020,"c:\users\USER\primesieve\sieve.exe"
+"ntdll.dll!0x1800a738a",0.0010,"c:\windows\system32\ntdll.dll"
+
+"10 HOTTEST PROCESSES (Sort Event - CPU_TIME)"
+PROCESS,"CPU_TIME" (seconds)
+"c:\users\USER\primesieve\sieve.exe (PID:33788)",0.4630
+
+"10 HOTTEST MODULES (Sort Event - CPU_TIME)"
+MODULE,"CPU_TIME" (seconds)
+"c:\users\USER\primesieve\sieve.exe",0.4620
+"c:\windows\system32\ntdll.dll",0.0010
+
+"10 HOTTEST THREADS (Sort Event - CPU_TIME)"
+THREAD,"CPU_TIME" (seconds),THREAD ID
+"Thread-33772 (PID:33788)",0.4630,"33772"

@@ -1,0 +1,21 @@
+﻿AMDuProfPcm.exe : [32m[01:35:39.412] [INFO ] [CFG] BuildDfUmcSmnConfig: UMC SMN layout enabled (preZen4=1, 
+channelCnt=12, subChannelCnt=1)[0m
+At C:\Users\USER\Primesieve\uprof.ps1:71 char:5
++     & $pcm top -m ipc,l2,dc -c $target -I 256 -d $sec -o "$raw\$name. ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([32m[01:35:39....annelCnt=1)[0m:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[32m[01:35:39.413] [INFO ] [GEN] Created output directory: 
+C:\Users\USER\AppData\Local\Temp\AMDuProf-USER\AMDuProfPcm\AMDuProfPcm-Top_Dec-12-2026_01-35-39[0m
+[32m[01:35:39.413] [INFO ] [CFG] Loading .conf XML from: C:\Program Files\AMD\AMDuProf\bin\Data\Config\ (filtered)[0m
+[32m[01:35:39.414] [INFO ] [CFG] Successfully loaded .conf - 1 PMU types loaded[0m
+[33m[01:35:39.414] [WARN ] [ARG] Logging interval (256 ms) is not an exact multiple of the maximum sampling period 
+(112 ms, from 'core'). Adjusted to 336 ms.[0m
+[32m[01:35:39.414] [INFO ] [CFG] BuildDfUmcSmnConfig: UMC SMN layout enabled (preZen4=1, channelCnt=12, 
+subChannelCnt=1)[0m
+[33m[01:35:39.415] [WARN ] [DAT] IRPERF MSR is not available on this platform. Retired instructions will be counted 
+with PMCx0C0 instead.[0m
+[32m[01:35:39.440] [INFO ] [RPT] Report type: Top (live TUI)[0m
+[32m[01:35:46.503] [INFO ] [RPT] Top report written: results\uprof\seg-2048-1.txt[0m
+[32m[01:35:46.504] [INFO ] [GEN] Profile Complete[0m

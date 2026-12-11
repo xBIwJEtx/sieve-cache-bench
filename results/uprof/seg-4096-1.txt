@@ -1,0 +1,780 @@
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |  4477847700.000 |  4477847700.000 | 
+Retired Macro Ops      |  3524447506.000 |  3524447506.000 | 
+Cycles Not in Halt     |  1846647274.000 |  1846647274.000 | 
+Utilization (%)        |         100.000 |         100.000 | 
+System time (%)        |           0.772 |           0.772 | 
+User time (%)          |          98.815 |          98.815 | 
+System instructions (  |           0.212 |           0.212 | 
+User instructions (%)  |          99.788 |          99.788 | 
+Eff Freq (MHz)         |        4448.044 |        4448.044 | 
+IPC (Sys + User)       |           2.494 |           2.494 | 
+IPC (Sys)              |           0.682 |           0.682 | 
+IPC (User)             |           2.508 |           2.508 | 
+CPI (Sys + User)       |           0.401 |           0.401 | 
+CPI (Sys)              |           1.467 |           1.467 | 
+CPI (User)             |           0.399 |           0.399 | 
+Giga Instructions Per  |          11.052 |          11.052 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         219.679 |         219.679 | 
+Retired Branches Misp  |           0.052 |           0.052 | 
+DC Fills From L2 (pti  |          32.802 |          32.802 | 
+DC Fills From L3 or d  |          72.160 |          72.160 | 
+DC Fills From Local M  |           0.011 |           0.011 | 
+L2 Access (pti)        |         136.703 |         136.703 | 
+L2 Access from IC Mis  |           0.150 |           0.150 | 
+L2 Access from DC Mis  |         104.022 |         104.022 | 
+L2 Access from L2 HWP  |          44.275 |          44.275 | 
+L2 Miss (pti)          |         107.235 |         107.235 | 
+L2 Miss from IC Miss   |           1.402 |           1.402 | 
+L2 Miss from DC Miss   |          69.355 |          69.355 | 
+L2 Miss from L2 HWPF   |          36.478 |          36.478 | 
+L2 Hit (pti)           |          40.398 |          40.398 | 
+L2 Hit from IC Miss (  |           0.029 |           0.029 | 
+L2 Hit from DC Miss (  |          32.571 |          32.571 | 
+L2 Hit from L2 HWPF (  |           7.797 |           7.797 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |  3519952677.000 |  3519952677.000 | 
+Retired Macro Ops      |  2788793278.000 |  2788793278.000 | 
+Cycles Not in Halt     |  1409467804.000 |  1409467804.000 | 
+Utilization (%)        |         100.000 |         100.000 | 
+System time (%)        |           0.728 |           0.728 | 
+User time (%)          |          98.884 |          98.884 | 
+System instructions (  |           0.210 |           0.210 | 
+User instructions (%)  |          99.790 |          99.790 | 
+Eff Freq (MHz)         |        4445.419 |        4445.419 | 
+IPC (Sys + User)       |           2.469 |           2.469 | 
+IPC (Sys)              |           0.709 |           0.709 | 
+IPC (User)             |           2.481 |           2.481 | 
+CPI (Sys + User)       |           0.405 |           0.405 | 
+CPI (Sys)              |           1.410 |           1.410 | 
+CPI (User)             |           0.403 |           0.403 | 
+Giga Instructions Per  |          10.934 |          10.934 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         216.388 |         216.388 | 
+Retired Branches Misp  |           0.040 |           0.040 | 
+DC Fills From L2 (pti  |          32.201 |          32.201 | 
+DC Fills From L3 or d  |          55.499 |          55.499 | 
+DC Fills From Local M  |           0.013 |           0.013 | 
+L2 Access (pti)        |         152.601 |         152.601 | 
+L2 Access from IC Mis  |           0.147 |           0.147 | 
+L2 Access from DC Mis  |          90.724 |          90.724 | 
+L2 Access from L2 HWP  |          48.599 |          48.599 | 
+L2 Miss (pti)          |          99.726 |          99.726 | 
+L2 Miss from IC Miss   |           1.184 |           1.184 | 
+L2 Miss from DC Miss   |          59.310 |          59.310 | 
+L2 Miss from L2 HWPF   |          39.232 |          39.232 | 
+L2 Hit (pti)           |          44.797 |          44.797 | 
+L2 Hit from IC Miss (  |           0.028 |           0.028 | 
+L2 Hit from DC Miss (  |          35.401 |          35.401 | 
+L2 Hit from L2 HWPF (  |           9.368 |           9.368 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |  3275203078.000 |  3275203078.000 | 
+Retired Macro Ops      |  2580966820.000 |  2580966820.000 | 
+Cycles Not in Halt     |  1363407600.000 |  1363407600.000 | 
+Utilization (%)        |         100.000 |         100.000 | 
+System time (%)        |           0.712 |           0.712 | 
+User time (%)          |          98.902 |          98.902 | 
+System instructions (  |           0.213 |           0.213 | 
+User instructions (%)  |          99.787 |          99.787 | 
+Eff Freq (MHz)         |        4455.244 |        4455.244 | 
+IPC (Sys + User)       |           2.518 |           2.518 | 
+IPC (Sys)              |           0.749 |           0.749 | 
+IPC (User)             |           2.531 |           2.531 | 
+CPI (Sys + User)       |           0.397 |           0.397 | 
+CPI (Sys)              |           1.336 |           1.336 | 
+CPI (User)             |           0.395 |           0.395 | 
+Giga Instructions Per  |          11.178 |          11.178 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         222.532 |         222.532 | 
+Retired Branches Misp  |           0.062 |           0.062 | 
+DC Fills From L2 (pti  |          31.967 |          31.967 | 
+DC Fills From L3 or d  |          71.295 |          71.295 | 
+DC Fills From Local M  |           0.006 |           0.006 | 
+L2 Access (pti)        |         134.253 |         134.253 | 
+L2 Access from IC Mis  |           0.142 |           0.142 | 
+L2 Access from DC Mis  |         105.695 |         105.695 | 
+L2 Access from L2 HWP  |          42.537 |          42.537 | 
+L2 Miss (pti)          |         105.105 |         105.105 | 
+L2 Miss from IC Miss   |           1.405 |           1.405 | 
+L2 Miss from DC Miss   |          68.762 |          68.762 | 
+L2 Miss from L2 HWPF   |          34.938 |          34.938 | 
+L2 Hit (pti)           |          39.432 |          39.432 | 
+L2 Hit from IC Miss (  |           0.066 |           0.066 | 
+L2 Hit from DC Miss (  |          31.767 |          31.767 | 
+L2 Hit from L2 HWPF (  |           7.599 |           7.599 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |  3312027928.000 |  3312027928.000 | 
+Retired Macro Ops      |  2639560861.000 |  2639560861.000 | 
+Cycles Not in Halt     |  1356146743.000 |  1356146743.000 | 
+Utilization (%)        |         100.000 |         100.000 | 
+System time (%)        |           0.586 |           0.586 | 
+User time (%)          |          99.071 |          99.071 | 
+System instructions (  |           0.209 |           0.209 | 
+User instructions (%)  |          99.791 |          99.791 | 
+Eff Freq (MHz)         |        4472.039 |        4472.039 | 
+IPC (Sys + User)       |           2.475 |           2.475 | 
+IPC (Sys)              |           0.878 |           0.878 | 
+IPC (User)             |           2.484 |           2.484 | 
+CPI (Sys + User)       |           0.404 |           0.404 | 
+CPI (Sys)              |           1.138 |           1.138 | 
+CPI (User)             |           0.402 |           0.402 | 
+Giga Instructions Per  |          11.034 |          11.034 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         215.136 |         215.136 | 
+Retired Branches Misp  |           0.056 |           0.056 | 
+DC Fills From L2 (pti  |          34.371 |          34.371 | 
+DC Fills From L3 or d  |          52.914 |          52.914 | 
+DC Fills From Local M  |           0.005 |           0.005 | 
+L2 Access (pti)        |         150.810 |         150.810 | 
+L2 Access from IC Mis  |           0.130 |           0.130 | 
+L2 Access from DC Mis  |          93.308 |          93.308 | 
+L2 Access from L2 HWP  |          46.880 |          46.880 | 
+L2 Miss (pti)          |         101.508 |         101.508 | 
+L2 Miss from IC Miss   |           1.271 |           1.271 | 
+L2 Miss from DC Miss   |          62.121 |          62.121 | 
+L2 Miss from L2 HWPF   |          38.116 |          38.116 | 
+L2 Hit (pti)           |          45.175 |          45.175 | 
+L2 Hit from IC Miss (  |           0.027 |           0.027 | 
+L2 Hit from DC Miss (  |          36.384 |          36.384 | 
+L2 Hit from L2 HWPF (  |           8.764 |           8.764 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |  4397978786.000 |  4397978786.000 | 
+Retired Macro Ops      |  3511356012.000 |  3511356012.000 | 
+Cycles Not in Halt     |  1798989464.000 |  1798989464.000 | 
+Utilization (%)        |         100.000 |         100.000 | 
+System time (%)        |           0.639 |           0.639 | 
+User time (%)          |          99.010 |          99.010 | 
+System instructions (  |           0.227 |           0.227 | 
+User instructions (%)  |          99.773 |          99.773 | 
+Eff Freq (MHz)         |        4476.251 |        4476.251 | 
+IPC (Sys + User)       |           2.450 |           2.450 | 
+IPC (Sys)              |           0.866 |           0.866 | 
+IPC (User)             |           2.460 |           2.460 | 
+CPI (Sys + User)       |           0.408 |           0.408 | 
+CPI (Sys)              |           1.155 |           1.155 | 
+CPI (User)             |           0.406 |           0.406 | 
+Giga Instructions Per  |          10.932 |          10.932 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         217.020 |         217.020 | 
+Retired Branches Misp  |           0.060 |           0.060 | 
+DC Fills From L2 (pti  |          34.199 |          34.199 | 
+DC Fills From L3 or d  |          66.581 |          66.581 | 
+DC Fills From Local M  |           0.004 |           0.004 | 
+L2 Access (pti)        |         140.779 |         140.779 | 
+L2 Access from IC Mis  |           0.156 |           0.156 | 
+L2 Access from DC Mis  |          95.787 |          95.787 | 
+L2 Access from L2 HWP  |          44.514 |          44.514 | 
+L2 Miss (pti)          |         100.013 |         100.013 | 
+L2 Miss from IC Miss   |           1.430 |           1.430 | 
+L2 Miss from DC Miss   |          61.889 |          61.889 | 
+L2 Miss from L2 HWPF   |          36.694 |          36.694 | 
+L2 Hit (pti)           |          42.562 |          42.562 | 
+L2 Hit from IC Miss (  |           0.027 |           0.027 | 
+L2 Hit from DC Miss (  |          34.716 |          34.716 | 
+L2 Hit from L2 HWPF (  |           7.819 |           7.819 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |  3310099458.000 |  3310099458.000 | 
+Retired Macro Ops      |  2619815603.000 |  2619815603.000 | 
+Cycles Not in Halt     |  1359757163.000 |  1359757163.000 | 
+Utilization (%)        |         100.000 |         100.000 | 
+System time (%)        |           0.677 |           0.677 | 
+User time (%)          |          98.951 |          98.951 | 
+System instructions (  |           0.230 |           0.230 | 
+User instructions (%)  |          99.770 |          99.770 | 
+Eff Freq (MHz)         |        4470.323 |        4470.323 | 
+IPC (Sys + User)       |           2.413 |           2.413 | 
+IPC (Sys)              |           0.817 |           0.817 | 
+IPC (User)             |           2.424 |           2.424 | 
+CPI (Sys + User)       |           0.414 |           0.414 | 
+CPI (Sys)              |           1.223 |           1.223 | 
+CPI (User)             |           0.412 |           0.412 | 
+Giga Instructions Per  |          10.752 |          10.752 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         218.181 |         218.181 | 
+Retired Branches Misp  |           0.058 |           0.058 | 
+DC Fills From L2 (pti  |          34.363 |          34.363 | 
+DC Fills From L3 or d  |          66.678 |          66.678 | 
+DC Fills From Local M  |           0.005 |           0.005 | 
+L2 Access (pti)        |         142.930 |         142.930 | 
+L2 Access from IC Mis  |           0.142 |           0.142 | 
+L2 Access from DC Mis  |         101.021 |         101.021 | 
+L2 Access from L2 HWP  |          41.814 |          41.814 | 
+L2 Miss (pti)          |         101.984 |         101.984 | 
+L2 Miss from IC Miss   |           1.363 |           1.363 | 
+L2 Miss from DC Miss   |          66.595 |          66.595 | 
+L2 Miss from L2 HWPF   |          34.026 |          34.026 | 
+L2 Hit (pti)           |          41.848 |          41.848 | 
+L2 Hit from IC Miss (  |           0.028 |           0.028 | 
+L2 Hit from DC Miss (  |          34.032 |          34.032 | 
+L2 Hit from L2 HWPF (  |           7.787 |           7.787 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |  3642545885.000 |  3642545885.000 | 
+Retired Macro Ops      |  2899964766.000 |  2899964766.000 | 
+Cycles Not in Halt     |  1420512517.000 |  1420512517.000 | 
+Utilization (%)        |         100.000 |         100.000 | 
+System time (%)        |           0.567 |           0.567 | 
+User time (%)          |          99.094 |          99.094 | 
+System instructions (  |           0.210 |           0.210 | 
+User instructions (%)  |          99.790 |          99.790 | 
+Eff Freq (MHz)         |        4471.138 |        4471.138 | 
+IPC (Sys + User)       |           2.429 |           2.429 | 
+IPC (Sys)              |           0.898 |           0.898 | 
+IPC (User)             |           2.438 |           2.438 | 
+CPI (Sys + User)       |           0.412 |           0.412 | 
+CPI (Sys)              |           1.114 |           1.114 | 
+CPI (User)             |           0.410 |           0.410 | 
+Giga Instructions Per  |          10.829 |          10.829 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         214.864 |         214.864 | 
+Retired Branches Misp  |           0.067 |           0.067 | 
+DC Fills From L2 (pti  |          34.536 |          34.536 | 
+DC Fills From L3 or d  |          65.083 |          65.083 | 
+DC Fills From Local M  |           0.002 |           0.002 | 
+L2 Access (pti)        |         143.281 |         143.281 | 
+L2 Access from IC Mis  |           0.126 |           0.126 | 
+L2 Access from DC Mis  |          91.405 |          91.405 | 
+L2 Access from L2 HWP  |          43.362 |          43.362 | 
+L2 Miss (pti)          |          93.531 |          93.531 | 
+L2 Miss from IC Miss   |           1.232 |           1.232 | 
+L2 Miss from DC Miss   |          57.060 |          57.060 | 
+L2 Miss from L2 HWPF   |          35.239 |          35.239 | 
+L2 Hit (pti)           |          42.768 |          42.768 | 
+L2 Hit from IC Miss (  |           0.026 |           0.026 | 
+L2 Hit from DC Miss (  |          34.619 |          34.619 | 
+L2 Hit from L2 HWPF (  |           8.123 |           8.123 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |  4306982399.000 |  4306982399.000 | 
+Retired Macro Ops      |  3420246638.000 |  3420246638.000 | 
+Cycles Not in Halt     |  1848608822.000 |  1848608822.000 | 
+Utilization (%)        |         100.000 |         100.000 | 
+System time (%)        |           0.664 |           0.664 | 
+User time (%)          |          98.947 |          98.947 | 
+System instructions (  |           0.218 |           0.218 | 
+User instructions (%)  |          99.782 |          99.782 | 
+Eff Freq (MHz)         |        4473.041 |        4473.041 | 
+IPC (Sys + User)       |           2.474 |           2.474 | 
+IPC (Sys)              |           0.808 |           0.808 | 
+IPC (User)             |           2.485 |           2.485 | 
+CPI (Sys + User)       |           0.404 |           0.404 | 
+CPI (Sys)              |           1.238 |           1.238 | 
+CPI (User)             |           0.402 |           0.402 | 
+Giga Instructions Per  |          11.025 |          11.025 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         218.572 |         218.572 | 
+Retired Branches Misp  |           0.045 |           0.045 | 
+DC Fills From L2 (pti  |          33.013 |          33.013 | 
+DC Fills From L3 or d  |          63.737 |          63.737 | 
+DC Fills From Local M  |           0.038 |           0.038 | 
+L2 Access (pti)        |         142.918 |         142.918 | 
+L2 Access from IC Mis  |           0.138 |           0.138 | 
+L2 Access from DC Mis  |          98.102 |          98.102 | 
+L2 Access from L2 HWP  |          43.001 |          43.001 | 
+L2 Miss (pti)          |          99.801 |          99.801 | 
+L2 Miss from IC Miss   |           1.322 |           1.322 | 
+L2 Miss from DC Miss   |          63.349 |          63.349 | 
+L2 Miss from L2 HWPF   |          35.130 |          35.130 | 
+L2 Hit (pti)           |          42.717 |          42.717 | 
+L2 Hit from IC Miss (  |           0.036 |           0.036 | 
+L2 Hit from DC Miss (  |          34.810 |          34.810 | 
+L2 Hit from L2 HWPF (  |           7.871 |           7.871 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |  3395584587.000 |  3395584587.000 | 
+Retired Macro Ops      |  2687911950.000 |  2687911950.000 | 
+Cycles Not in Halt     |  1353960071.000 |  1353960071.000 | 
+Utilization (%)        |         100.000 |         100.000 | 
+System time (%)        |           0.701 |           0.701 | 
+User time (%)          |          98.939 |          98.939 | 
+System instructions (  |           0.239 |           0.239 | 
+User instructions (%)  |          99.761 |          99.761 | 
+Eff Freq (MHz)         |        4472.130 |        4472.130 | 
+IPC (Sys + User)       |           2.377 |           2.377 | 
+IPC (Sys)              |           0.807 |           0.807 | 
+IPC (User)             |           2.389 |           2.389 | 
+CPI (Sys + User)       |           0.421 |           0.421 | 
+CPI (Sys)              |           1.239 |           1.239 | 
+CPI (User)             |           0.419 |           0.419 | 
+Giga Instructions Per  |          10.597 |          10.597 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         217.599 |         217.599 | 
+Retired Branches Misp  |           0.058 |           0.058 | 
+DC Fills From L2 (pti  |          32.902 |          32.902 | 
+DC Fills From L3 or d  |          68.246 |          68.246 | 
+DC Fills From Local M  |           0.003 |           0.003 | 
+L2 Access (pti)        |         140.492 |         140.492 | 
+L2 Access from IC Mis  |           0.135 |           0.135 | 
+L2 Access from DC Mis  |         102.089 |         102.089 | 
+L2 Access from L2 HWP  |          44.371 |          44.371 | 
+L2 Miss (pti)          |         104.324 |         104.324 | 
+L2 Miss from IC Miss   |           1.368 |           1.368 | 
+L2 Miss from DC Miss   |          66.656 |          66.656 | 
+L2 Miss from L2 HWPF   |          36.299 |          36.299 | 
+L2 Hit (pti)           |          40.706 |          40.706 | 
+L2 Hit from IC Miss (  |           0.024 |           0.024 | 
+L2 Hit from DC Miss (  |          32.610 |          32.610 | 
+L2 Hit from L2 HWPF (  |           8.072 |           8.072 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |  1178355862.000 |  1178355862.000 | 
+Retired Macro Ops      |   935132014.000 |   935132014.000 | 
+Cycles Not in Halt     |   501902423.000 |   501902423.000 | 
+Utilization (%)        |          35.606 |          35.606 | 
+System time (%)        |           2.906 |           2.906 | 
+User time (%)          |          93.131 |          93.131 | 
+System instructions (  |           1.295 |           1.295 | 
+User instructions (%)  |          98.705 |          98.705 | 
+Eff Freq (MHz)         |        4345.312 |        4345.312 | 
+IPC (Sys + User)       |           2.444 |           2.444 | 
+IPC (Sys)              |           1.046 |           1.046 | 
+IPC (User)             |           2.488 |           2.488 | 
+CPI (Sys + User)       |           0.409 |           0.409 | 
+CPI (Sys)              |           0.956 |           0.956 | 
+CPI (User)             |           0.402 |           0.402 | 
+Giga Instructions Per  |           3.633 |           3.633 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         221.298 |         221.298 | 
+Retired Branches Misp  |           0.136 |           0.136 | 
+DC Fills From L2 (pti  |          11.964 |          11.964 | 
+DC Fills From L3 or d  |          10.988 |          10.988 | 
+DC Fills From Local M  |           3.169 |           3.169 | 
+L2 Access (pti)        |          95.277 |          95.277 | 
+L2 Access from IC Mis  |           1.267 |           1.267 | 
+L2 Access from DC Mis  |         104.354 |         104.354 | 
+L2 Access from L2 HWP  |          16.771 |          16.771 | 
+L2 Miss (pti)          |          82.210 |          82.210 | 
+L2 Miss from IC Miss   |           1.734 |           1.734 | 
+L2 Miss from DC Miss   |          68.410 |          68.410 | 
+L2 Miss from L2 HWPF   |          12.066 |          12.066 | 
+L2 Hit (pti)           |          24.170 |          24.170 | 
+L2 Hit from IC Miss (  |           0.359 |           0.359 | 
+L2 Hit from DC Miss (  |          19.106 |          19.106 | 
+L2 Hit from L2 HWPF (  |           4.704 |           4.704 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |    29857765.000 |    29857765.000 | 
+Retired Macro Ops      |    38016238.000 |    38016238.000 | 
+Cycles Not in Halt     |    72998872.000 |    72998872.000 | 
+Utilization (%)        |          13.172 |          13.172 | 
+System time (%)        |          38.224 |          38.224 | 
+User time (%)          |          45.986 |          45.986 | 
+System instructions (  |          47.696 |          47.696 | 
+User instructions (%)  |          52.304 |          52.304 | 
+Eff Freq (MHz)         |        3829.663 |        3829.663 | 
+IPC (Sys + User)       |           0.425 |           0.425 | 
+IPC (Sys)              |           0.446 |           0.446 | 
+IPC (User)             |           0.407 |           0.407 | 
+CPI (Sys + User)       |           2.356 |           2.356 | 
+CPI (Sys)              |           2.242 |           2.242 | 
+CPI (User)             |           2.459 |           2.459 | 
+Giga Instructions Per  |           0.180 |           0.180 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         203.124 |         203.124 | 
+Retired Branches Misp  |           7.504 |           7.504 | 
+DC Fills From L2 (pti  |          14.595 |          14.595 | 
+DC Fills From L3 or d  |          14.912 |          14.912 | 
+DC Fills From Local M  |           5.653 |           5.653 | 
+L2 Access (pti)        |         134.717 |         134.717 | 
+L2 Access from IC Mis  |         131.216 |         131.216 | 
+L2 Access from DC Mis  |          43.453 |          43.453 | 
+L2 Access from L2 HWP  |          11.920 |          11.920 | 
+L2 Miss (pti)          |          90.247 |          90.247 | 
+L2 Miss from IC Miss   |          57.186 |          57.186 | 
+L2 Miss from DC Miss   |          25.119 |          25.119 | 
+L2 Miss from L2 HWPF   |           7.941 |           7.941 | 
+L2 Hit (pti)           |          36.011 |          36.011 | 
+L2 Hit from IC Miss (  |          26.205 |          26.205 | 
+L2 Hit from DC Miss (  |           5.827 |           5.827 | 
+L2 Hit from L2 HWPF (  |           3.979 |           3.979 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |   292036505.000 |   292036505.000 | 
+Retired Macro Ops      |   290837736.000 |   290837736.000 | 
+Cycles Not in Halt     |   226362918.000 |   226362918.000 | 
+Utilization (%)        |           4.794 |           4.794 | 
+System time (%)        |          46.001 |          46.001 | 
+User time (%)          |          22.353 |          22.353 | 
+System instructions (  |          81.058 |          81.058 | 
+User instructions (%)  |          18.942 |          18.942 | 
+Eff Freq (MHz)         |        3121.040 |        3121.040 | 
+IPC (Sys + User)       |           0.356 |           0.356 | 
+IPC (Sys)              |           0.429 |           0.429 | 
+IPC (User)             |           0.206 |           0.206 | 
+CPI (Sys + User)       |           2.810 |           2.810 | 
+CPI (Sys)              |           2.333 |           2.333 | 
+CPI (User)             |           4.852 |           4.852 | 
+Giga Instructions Per  |           0.036 |           0.036 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         197.424 |         197.424 | 
+Retired Branches Misp  |          16.136 |          16.136 | 
+DC Fills From L2 (pti  |           6.251 |           6.251 | 
+DC Fills From L3 or d  |           5.029 |           5.029 | 
+DC Fills From Local M  |           1.750 |           1.750 | 
+L2 Access (pti)        |         218.073 |         218.073 | 
+L2 Access from IC Mis  |          93.223 |          93.223 | 
+L2 Access from DC Mis  |          26.834 |          26.834 | 
+L2 Access from L2 HWP  |          18.931 |          18.931 | 
+L2 Miss (pti)          |          60.219 |          60.219 | 
+L2 Miss from IC Miss   |          35.318 |          35.318 | 
+L2 Miss from DC Miss   |          11.740 |          11.740 | 
+L2 Miss from L2 HWPF   |          13.161 |          13.161 | 
+L2 Hit (pti)           |          30.342 |          30.342 | 
+L2 Hit from IC Miss (  |           6.384 |           6.384 | 
+L2 Hit from DC Miss (  |          18.188 |          18.188 | 
+L2 Hit from L2 HWPF (  |           5.770 |           5.770 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |     3484935.000 |     3484935.000 | 
+Retired Macro Ops      |     5058720.000 |     5058720.000 | 
+Cycles Not in Halt     |    12698473.000 |    12698473.000 | 
+Utilization (%)        |           3.459 |           3.459 | 
+System time (%)        |          43.177 |          43.177 | 
+User time (%)          |           5.004 |           5.004 | 
+System instructions (  |          90.950 |          90.950 | 
+User instructions (%)  |           9.050 |           9.050 | 
+Eff Freq (MHz)         |        3093.285 |        3093.285 | 
+IPC (Sys + User)       |           0.277 |           0.277 | 
+IPC (Sys)              |           0.281 |           0.281 | 
+IPC (User)             |           0.242 |           0.242 | 
+CPI (Sys + User)       |           3.608 |           3.608 | 
+CPI (Sys)              |           3.555 |           3.555 | 
+CPI (User)             |           4.140 |           4.140 | 
+Giga Instructions Per  |           0.014 |           0.014 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         195.852 |         195.852 | 
+Retired Branches Misp  |          41.364 |          41.364 | 
+DC Fills From L2 (pti  |          12.619 |          12.619 | 
+DC Fills From L3 or d  |          41.501 |          41.501 | 
+DC Fills From Local M  |           0.402 |           0.402 | 
+L2 Access (pti)        |         414.198 |         414.198 | 
+L2 Access from IC Mis  |         352.817 |         352.817 | 
+L2 Access from DC Mis  |          55.824 |          55.824 | 
+L2 Access from L2 HWP  |          26.279 |          26.279 | 
+L2 Miss (pti)          |         317.069 |         317.069 | 
+L2 Miss from IC Miss   |         255.632 |         255.632 | 
+L2 Miss from DC Miss   |          40.927 |          40.927 | 
+L2 Miss from L2 HWPF   |          20.511 |          20.511 | 
+L2 Hit (pti)           |         116.804 |         116.804 | 
+L2 Hit from IC Miss (  |          98.516 |          98.516 | 
+L2 Hit from DC Miss (  |          12.520 |          12.520 | 
+L2 Hit from L2 HWPF (  |           5.768 |           5.768 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |     3663796.000 |     3663796.000 | 
+Retired Macro Ops      |     5324162.000 |     5324162.000 | 
+Cycles Not in Halt     |    14074583.000 |    14074583.000 | 
+Utilization (%)        |           3.826 |           3.826 | 
+System time (%)        |          47.762 |          47.762 | 
+User time (%)          |           8.154 |           8.154 | 
+System instructions (  |          92.842 |          92.842 | 
+User instructions (%)  |           7.158 |           7.158 | 
+Eff Freq (MHz)         |        3091.687 |        3091.687 | 
+IPC (Sys + User)       |           0.265 |           0.265 | 
+IPC (Sys)              |           0.288 |           0.288 | 
+IPC (User)             |           0.130 |           0.130 | 
+CPI (Sys + User)       |           3.778 |           3.778 | 
+CPI (Sys)              |           3.476 |           3.476 | 
+CPI (User)             |           7.698 |           7.698 | 
+Giga Instructions Per  |           0.018 |           0.018 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         198.073 |         198.073 | 
+Retired Branches Misp  |          40.561 |          40.561 | 
+DC Fills From L2 (pti  |          12.679 |          12.679 | 
+DC Fills From L3 or d  |          33.677 |          33.677 | 
+DC Fills From Local M  |           6.488 |           6.488 | 
+L2 Access (pti)        |         147.995 |         147.995 | 
+L2 Access from IC Mis  |         105.945 |         105.945 | 
+L2 Access from DC Mis  |          30.227 |          30.227 | 
+L2 Access from L2 HWP  |           9.082 |           9.082 | 
+L2 Miss (pti)          |          86.162 |          86.162 | 
+L2 Miss from IC Miss   |          62.516 |          62.516 | 
+L2 Miss from DC Miss   |          17.074 |          17.074 | 
+L2 Miss from L2 HWPF   |           6.572 |           6.572 | 
+L2 Hit (pti)           |         101.611 |         101.611 | 
+L2 Hit from IC Miss (  |          84.405 |          84.405 | 
+L2 Hit from DC Miss (  |          14.696 |          14.696 | 
+L2 Hit from L2 HWPF (  |           2.510 |           2.510 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |     3805650.000 |     3805650.000 | 
+Retired Macro Ops      |     5500729.000 |     5500729.000 | 
+Cycles Not in Halt     |    13877425.000 |    13877425.000 | 
+Utilization (%)        |           3.436 |           3.436 | 
+System time (%)        |          41.175 |          41.175 | 
+User time (%)          |           6.042 |           6.042 | 
+System instructions (  |          92.676 |          92.676 | 
+User instructions (%)  |           7.324 |           7.324 | 
+Eff Freq (MHz)         |        3106.446 |        3106.446 | 
+IPC (Sys + User)       |           0.255 |           0.255 | 
+IPC (Sys)              |           0.271 |           0.271 | 
+IPC (User)             |           0.146 |           0.146 | 
+CPI (Sys + User)       |           3.922 |           3.922 | 
+CPI (Sys)              |           3.690 |           3.690 | 
+CPI (User)             |           6.852 |           6.852 | 
+Giga Instructions Per  |           0.013 |           0.013 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         203.139 |         203.139 | 
+Retired Branches Misp  |          38.217 |          38.217 | 
+DC Fills From L2 (pti  |          14.158 |          14.158 | 
+DC Fills From L3 or d  |          19.735 |          19.735 | 
+DC Fills From Local M  |           6.185 |           6.185 | 
+L2 Access (pti)        |         396.205 |         396.205 | 
+L2 Access from IC Mis  |         344.217 |         344.217 | 
+L2 Access from DC Mis  |          51.532 |          51.532 | 
+L2 Access from L2 HWP  |          26.516 |          26.516 | 
+L2 Miss (pti)          |         310.227 |         310.227 | 
+L2 Miss from IC Miss   |         251.413 |         251.413 | 
+L2 Miss from DC Miss   |          38.478 |          38.478 | 
+L2 Miss from L2 HWPF   |          20.335 |          20.335 | 
+L2 Hit (pti)           |         114.695 |         114.695 | 
+L2 Hit from IC Miss (  |          96.264 |          96.264 | 
+L2 Hit from DC Miss (  |          12.250 |          12.250 | 
+L2 Hit from L2 HWPF (  |           6.181 |           6.181 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |     9100602.000 |     9100602.000 | 
+Retired Macro Ops      |    13938273.000 |    13938273.000 | 
+Cycles Not in Halt     |    39961310.000 |    39961310.000 | 
+Utilization (%)        |           3.491 |           3.491 | 
+System time (%)        |          44.421 |          44.421 | 
+User time (%)          |           2.009 |           2.009 | 
+System instructions (  |          98.627 |          98.627 | 
+User instructions (%)  |           1.373 |           1.373 | 
+Eff Freq (MHz)         |        3080.625 |        3080.625 | 
+IPC (Sys + User)       |           0.277 |           0.277 | 
+IPC (Sys)              |           0.285 |           0.285 | 
+IPC (User)             |           0.088 |           0.088 | 
+CPI (Sys + User)       |           3.616 |           3.616 | 
+CPI (Sys)              |           3.508 |           3.508 | 
+CPI (User)             |          11.396 |          11.396 | 
+Giga Instructions Per  |           0.014 |           0.014 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         195.081 |         195.081 | 
+Retired Branches Misp  |          34.216 |          34.216 | 
+DC Fills From L2 (pti  |           7.816 |           7.816 | 
+DC Fills From L3 or d  |          13.636 |          13.636 | 
+DC Fills From Local M  |           1.258 |           1.258 | 
+L2 Access (pti)        |         398.236 |         398.236 | 
+L2 Access from IC Mis  |         340.929 |         340.929 | 
+L2 Access from DC Mis  |          55.395 |          55.395 | 
+L2 Access from L2 HWP  |          26.709 |          26.709 | 
+L2 Miss (pti)          |         306.917 |         306.917 | 
+L2 Miss from IC Miss   |         245.354 |         245.354 | 
+L2 Miss from DC Miss   |          40.793 |          40.793 | 
+L2 Miss from L2 HWPF   |          20.770 |          20.770 | 
+L2 Hit (pti)           |         110.704 |         110.704 | 
+L2 Hit from IC Miss (  |          90.258 |          90.258 | 
+L2 Hit from DC Miss (  |          14.507 |          14.507 | 
+L2 Hit from L2 HWPF (  |           5.938 |           5.938 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |     4413871.000 |     4413871.000 | 
+Retired Macro Ops      |     6503475.000 |     6503475.000 | 
+Cycles Not in Halt     |    17116097.000 |    17116097.000 | 
+Utilization (%)        |           3.437 |           3.437 | 
+System time (%)        |          41.505 |          41.505 | 
+User time (%)          |           2.582 |           2.582 | 
+System instructions (  |          97.784 |          97.784 | 
+User instructions (%)  |           2.216 |           2.216 | 
+Eff Freq (MHz)         |        3036.249 |        3036.249 | 
+IPC (Sys + User)       |           0.269 |           0.269 | 
+IPC (Sys)              |           0.280 |           0.280 | 
+IPC (User)             |           0.102 |           0.102 | 
+CPI (Sys + User)       |           3.714 |           3.714 | 
+CPI (Sys)              |           3.576 |           3.576 | 
+CPI (User)             |           9.816 |           9.816 | 
+Giga Instructions Per  |           0.012 |           0.012 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         204.159 |         204.159 | 
+Retired Branches Misp  |          33.518 |          33.518 | 
+DC Fills From L2 (pti  |          13.235 |          13.235 | 
+DC Fills From L3 or d  |          24.675 |          24.675 | 
+DC Fills From Local M  |           6.115 |           6.115 | 
+L2 Access (pti)        |          82.433 |          82.433 | 
+L2 Access from IC Mis  |         349.714 |         349.714 | 
+L2 Access from DC Mis  |          54.974 |          54.974 | 
+L2 Access from L2 HWP  |           9.725 |           9.725 | 
+L2 Miss (pti)          |         305.246 |         305.246 | 
+L2 Miss from IC Miss   |         257.369 |         257.369 | 
+L2 Miss from DC Miss   |          41.224 |          41.224 | 
+L2 Miss from L2 HWPF   |           6.653 |           6.653 | 
+L2 Hit (pti)           |         104.771 |         104.771 | 
+L2 Hit from IC Miss (  |          88.197 |          88.197 | 
+L2 Hit from DC Miss (  |          13.503 |          13.503 | 
+L2 Hit from L2 HWPF (  |           3.073 |           3.073 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |    11944918.000 |    11944918.000 | 
+Retired Macro Ops      |    16383672.000 |    16383672.000 | 
+Cycles Not in Halt     |    29274151.000 |    29274151.000 | 
+Utilization (%)        |           4.148 |           4.148 | 
+System time (%)        |          34.923 |          34.923 | 
+User time (%)          |          25.944 |          25.944 | 
+System instructions (  |          74.237 |          74.237 | 
+User instructions (%)  |          25.763 |          25.763 | 
+Eff Freq (MHz)         |        3087.661 |        3087.661 | 
+IPC (Sys + User)       |           0.355 |           0.355 | 
+IPC (Sys)              |           0.460 |           0.460 | 
+IPC (User)             |           0.215 |           0.215 | 
+CPI (Sys + User)       |           2.814 |           2.814 | 
+CPI (Sys)              |           2.175 |           2.175 | 
+CPI (User)             |           4.655 |           4.655 | 
+Giga Instructions Per  |           0.028 |           0.028 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         199.383 |         199.383 | 
+Retired Branches Misp  |          10.740 |          10.740 | 
+DC Fills From L2 (pti  |          21.964 |          21.964 | 
+DC Fills From L3 or d  |          14.660 |          14.660 | 
+DC Fills From Local M  |           0.245 |           0.245 | 
+L2 Access (pti)        |         192.907 |         192.907 | 
+L2 Access from IC Mis  |         182.151 |         182.151 | 
+L2 Access from DC Mis  |          41.252 |          41.252 | 
+L2 Access from L2 HWP  |          20.349 |          20.349 | 
+L2 Miss (pti)          |         143.606 |         143.606 | 
+L2 Miss from IC Miss   |         104.626 |         104.626 | 
+L2 Miss from DC Miss   |          23.915 |          23.915 | 
+L2 Miss from L2 HWPF   |          15.064 |          15.064 | 
+L2 Hit (pti)           |          97.294 |          97.294 | 
+L2 Hit from IC Miss (  |          73.896 |          73.896 | 
+L2 Hit from DC Miss (  |          18.137 |          18.137 | 
+L2 Hit from L2 HWPF (  |           5.284 |           5.284 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |     5578548.000 |     5578548.000 | 
+Retired Macro Ops      |     8127356.000 |     8127356.000 | 
+Cycles Not in Halt     |    18198439.000 |    18198439.000 | 
+Utilization (%)        |           5.694 |           5.694 | 
+System time (%)        |          50.083 |          50.083 | 
+User time (%)          |          17.570 |          17.570 | 
+System instructions (  |          80.889 |          80.889 | 
+User instructions (%)  |          19.111 |          19.111 | 
+Eff Freq (MHz)         |        3091.018 |        3091.018 | 
+IPC (Sys + User)       |           0.504 |           0.504 | 
+IPC (Sys)              |           0.551 |           0.551 | 
+IPC (User)             |           0.371 |           0.371 | 
+CPI (Sys + User)       |           1.983 |           1.983 | 
+CPI (Sys)              |           1.815 |           1.815 | 
+CPI (User)             |           2.694 |           2.694 | 
+Giga Instructions Per  |           0.060 |           0.060 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         201.107 |         201.107 | 
+Retired Branches Misp  |          17.946 |          17.946 | 
+DC Fills From L2 (pti  |          12.257 |          12.257 | 
+DC Fills From L3 or d  |          10.969 |          10.969 | 
+DC Fills From Local M  |           2.756 |           2.756 | 
+L2 Access (pti)        |         356.171 |         356.171 | 
+L2 Access from IC Mis  |         326.915 |         326.915 | 
+L2 Access from DC Mis  |          56.962 |          56.962 | 
+L2 Access from L2 HWP  |          25.804 |          25.804 | 
+L2 Miss (pti)          |         291.867 |         291.867 | 
+L2 Miss from IC Miss   |         231.471 |         231.471 | 
+L2 Miss from DC Miss   |          40.212 |          40.212 | 
+L2 Miss from L2 HWPF   |          20.184 |          20.184 | 
+L2 Hit (pti)           |         104.037 |         104.037 | 
+L2 Hit from IC Miss (  |          82.998 |          82.998 | 
+L2 Hit from DC Miss (  |          15.432 |          15.432 | 
+L2 Hit from L2 HWPF (  |           5.620 |           5.620 | 
+
+CORE METRICS
+
+Metric                 |          System |       Package-0 | 
+                       |                 |                 | 
+Retired Instructions   |   431956424.000 |   431956424.000 | 
+Retired Macro Ops      |   547525394.000 |   547525394.000 | 
+Cycles Not in Halt     |   416627414.000 |   416627414.000 | 
+Utilization (%)        |          13.253 |          13.253 | 
+System time (%)        |          64.976 |          64.976 | 
+User time (%)          |          25.108 |          25.108 | 
+System instructions (  |          82.428 |          82.428 | 
+User instructions (%)  |          17.572 |          17.572 | 
+Eff Freq (MHz)         |        3346.577 |        3346.577 | 
+IPC (Sys + User)       |           0.898 |           0.898 | 
+IPC (Sys)              |           1.026 |           1.026 | 
+IPC (User)             |           0.566 |           0.566 | 
+CPI (Sys + User)       |           1.113 |           1.113 | 
+CPI (Sys)              |           0.974 |           0.974 | 
+CPI (User)             |           1.766 |           1.766 | 
+Giga Instructions Per  |           0.359 |           0.359 | 
+Locked Instructions (  |           0.000 |           0.000 | 
+Retired Branches (pti  |         202.231 |         202.231 | 
+Retired Branches Misp  |          15.132 |          15.132 | 
+DC Fills From L2 (pti  |          11.986 |          11.986 | 
+DC Fills From L3 or d  |           3.194 |           3.194 | 
+DC Fills From Local M  |           0.751 |           0.751 | 
+L2 Access (pti)        |         111.754 |         111.754 | 
+L2 Access from IC Mis  |         113.617 |         113.617 | 
+L2 Access from DC Mis  |          43.005 |          43.005 | 
+L2 Access from L2 HWP  |           8.521 |           8.521 | 
+L2 Miss (pti)          |          69.960 |          69.960 | 
+L2 Miss from IC Miss   |          42.141 |          42.141 | 
+L2 Miss from DC Miss   |          22.095 |          22.095 | 
+L2 Miss from L2 HWPF   |           5.724 |           5.724 | 
+L2 Hit (pti)           |          54.505 |          54.505 | 
+L2 Hit from IC Miss (  |          41.523 |          41.523 | 
+L2 Hit from DC Miss (  |          10.185 |          10.185 | 
+L2 Hit from L2 HWPF (  |           2.797 |           2.797 | 
+
