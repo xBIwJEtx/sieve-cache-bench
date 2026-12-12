@@ -2,4 +2,5 @@ sieve.exe
 *.pdb
 *.obj
 *.ilk
-results/uprof_tbp/*.db
+results/uprof_tbp/*
+!results/uprof_tbp/report.csv
