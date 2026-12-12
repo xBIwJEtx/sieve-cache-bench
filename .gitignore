@@ -1,0 +1,5 @@
+sieve.exe
+*.pdb
+*.obj
+*.ilk
+results/uprof_tbp/*.db
